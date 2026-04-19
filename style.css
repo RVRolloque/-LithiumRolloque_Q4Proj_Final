@@ -1,0 +1,599 @@
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Varela+Round&display=swap');
+
+/* Reset & Base Styling */
+table, th, td {
+  border: 1px solid black;
+}
+main{
+    margin-left: 10%;
+    margin-right: 10%;
+    padding-left: 10%;
+    padding-right: 10%;
+    background-image: linear-gradient(to bottom, rgb(63, 99, 129), rgb(25, 62, 92));
+}
+p{
+    font-family: "Varela Round", sans-serif;
+    font-weight: 400;
+    text-align:justify;
+    padding-bottom: 10px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+  background-color: rgb(1, 20, 37); 
+  margin: 0;
+  padding: 0;
+}
+
+/* Circle Logo Image */
+.imglogo img {
+  border-radius: 50%;
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+}
+
+/* Navbar container */
+.navbar{
+    background-color: rgb(36, 36, 36);
+}
+
+li, a, button {
+    font-family: "Varela Round", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    font-style: normal;
+    color: rgb(206, 205, 205);
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* Page Headings */
+h1 {
+    font-family: "Varela Round", sans-serif;
+    font-weight: 400;
+    font-size: 30px;
+    font-style: normal;
+    color: rgb(209, 211, 216);
+    text-align: center;
+    text-decoration: none;
+}
+
+h2 {
+    font-family: "Varela Round", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: rgb(209, 211, 216);
+    text-decoration: none; 
+    padding-bottom: 10px;
+}
+
+
+/* Navbar Flex Layout */
+.navdiv {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 10%;
+  position: relative;
+}
+
+/* Centered navbar title + links below */
+.navcenter {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+}
+
+.navtitle {
+  font-family: "Varela Round", sans-serif;
+  font-size: 40px;
+  font-weight: 600;
+  color: white;
+  margin-bottom: 8px; 
+}
+
+/* Spread Links Evenly */
+.navlinks {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  padding: 0;
+  margin-top: 5px;
+}
+
+/* Right Buttons */
+.nav-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.signup-btn,
+.signin-btn {
+  display: inline-block;
+  padding: 6px 14px;
+  font-size: 14px;
+  border-radius: 12px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  line-height: 1; 
+}
+
+.signup-btn {
+  background-color: rgb(125, 172, 179);
+  color: black;
+}
+
+.signin-btn {
+  background-color: rgb(33, 56, 119);
+  color: white;
+}
+
+.signup-btn:hover {
+  background-color: rgb(150, 200, 210);
+}
+
+.signin-btn:hover {
+  background-color: rgb(50, 80, 150);
+}
+
+/* Hover Effect on Links */
+.navlinks li a {
+  transition: color 0.3s ease;
+}
+
+.navlinks li a:hover {
+  color: rgb(211, 238, 253);
+}
+
+/* Header Image Cropped */
+.header-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;    
+  object-position: 45% 65%;
+  display: block; 
+}
+
+/* Rounded Content Boxes */
+.definition {
+  border-radius: 25px;
+  background-color: rgb(125, 172, 179);
+  padding: 20px;
+  width: 100%;
+  height: 100%;
+}
+
+/* Rounded Content Boxes */
+.background {
+  border-radius: 25px;
+  background-color: rgb(125, 172, 179);
+  padding: 20px;
+  width: 100%;
+  height: 100%;
+}
+
+/* Centered Table */
+table {
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  border-collapse: collapse; 
+}
+
+/* Slideshow Container with Shadow */
+.slideshow-container {
+  position: relative;
+  max-width: 600px;
+  margin: 20px auto;
+  overflow: hidden;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* Slides Setup */
+.slides {
+  position: relative;
+}
+.slide {
+  display: none;
+  text-align: center;
+}
+.slide img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+.caption {
+  background: rgba(0,0,0,0.6);
+  color: white;
+  padding: 8px;
+  font-size: 16px;
+}
+
+/* Show active slide */
+#slide1:checked ~ .slides .slide:nth-child(1),
+#slide2:checked ~ .slides .slide:nth-child(2),
+#slide3:checked ~ .slides .slide:nth-child(3) {
+  display: block;
+  animation: fade 0.8s;
+}
+
+@keyframes fade {
+  from {opacity: 0.4;}
+  to {opacity: 1;}
+}
+
+.statlinks{
+  list-style: none;        
+  padding: 0;
+  margin: 0;
+  display: flex;          
+  gap: 20px;                
+  justify-content: center;
+}
+
+.statlinks li a{
+  text-decoration: underline;
+  font-style: italic;
+  color: rgb(33, 56, 119);
+}
+
+/* Rounded Content Boxes */
+.global-actions {
+  border-radius: 25px;
+  background-color: rgb(125, 172, 179);
+  padding: 20px;
+  width: 100%;
+  height: 100%;
+}
+
+/* Rounded Content Boxes */
+.where-i-come-in {
+  border-radius: 25px;
+  background-color: rgb(125, 172, 179);
+  padding: 20px;
+  width: 100%;
+  height: 100%;
+}
+
+/* Rounded Content Boxes */
+.call-to-action {
+  border-radius: 25px;
+  background-color: rgb(125, 172, 179);
+  padding: 20px;
+  width: 100%;
+  height: 100%;
+  margin-bottom: 20px;
+}
+
+/* Rounded Content Boxes */
+.bg-about-me {
+  border-radius: 25px;
+  background-color: rgb(931, 73, 89);
+  padding: 20px;
+  width: 100%;
+  height: 100%;
+  margin-bottom: 20px;
+}
+
+/* Rounded Content Boxes */
+.me-about-me {
+  border-radius: 25px;
+  background-color: rgb(125, 172, 179);
+  padding: 20px;
+  width: 100%;
+  height: 100%;
+  margin-bottom: 20px;
+  margin-top: 20px;
+}
+
+/* Rounded Content Boxes */
+.related-site {
+  border-radius: 25px;
+  background-color: rgb(125, 172, 179);
+  padding: 20px;
+  width: 100%;
+  height: 100%;
+  margin-bottom: 20px;
+}
+
+.bg-about-me {
+  border-radius: 25px;
+  background-color: rgb(125, 172, 179);
+  padding: 20px;
+  width: 100%;
+  height: 100%;
+  margin-bottom: 20px;
+}
+
+.phtable {
+  align-items: center ;
+  text-align: center;  
+}
+
+/* Highlighted Recommended Link */
+.recommended {
+  text-decoration: underline;
+  font-style: italic;
+  color: rgb(248, 248, 248);               
+  border: 1px solid rgb(214, 214, 214);     
+  padding: 5px 10px;                  
+  border-radius: 6px;          
+}
+
+
+/* My Circullar Centered Image */
+.img-of-me {
+  border-radius: 50%;
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  display: block;         
+  margin-left: auto;       
+  margin-right: auto;
+}
+
+/* Footer Background */
+.footercontent {
+  padding-top: 10px;
+  padding-left: 40px;
+  background-color: rgb(36, 36, 36);
+  box-sizing: border-box; 
+  overflow: auto;
+}
+
+/* Side by Side Position */
+.infoo {
+  float: left;
+  width: 45%;
+}
+
+.references {
+  float: right;
+  width: 45%;
+}
+
+/* Extend Background Color to Cover the Float Elements */
+.dot {
+  padding-top: 250px;
+}
+
+h3 {
+    font-family: "Varela Round", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: rgb(209, 211, 216);
+    text-decoration: none; 
+}
+
+.sitli {
+    font-family: "Varela Round", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: rgb(0, 0, 0);
+    text-decoration: none; 
+}
+
+/* Rounded Content Boxes */
+.sit-and-sol-box {
+  border-radius: 25px;
+  background-color: rgb(125, 172, 179);
+  padding: 20px;
+  width: 100%;
+  height: 100%;
+  margin-bottom: 20px;
+}
+
+/* Sprites */
+.sprite {
+  /* background: image path, background-repeat, x coor, y coordinate */
+  background: url('google-logos-sprites.webp') no-repeat -41px -45px;
+  /* resizing the background image so that the logos are smaller */
+  background-size: 140px 140px; 
+  width: 25px;
+  height: 40px;
+}
+
+.sprite2 {
+  /* background: image path, background-repeat, x coor, y coordinate */
+  background: url('google-logos-sprites2.png') no-repeat -40px -9px;
+  /* resizing the background image so that the logos are smaller */
+  background-size: 200px 200px; 
+  width: 20px;
+  height: 40px;
+}
+
+/* Push Sign In to the right */
+.navlinks {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-right {
+  margin-left: auto;
+  display: flex;
+  gap: 10px;
+}
+
+.signup-btn {
+  background-color: rgb(125, 172, 179);
+  padding: 6px 12px;
+  border-radius: 10px;
+  color: black;
+}
+
+.signin-btn {
+  background-color: rgb(33, 56, 119);
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.signin-btn:hover {
+  background-color: rgb(50, 80, 150);
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.6);
+}
+
+.modal-content {
+  background-color: rgb(125, 172, 179);
+  margin: 10% auto;
+  padding: 20px;
+  width: 300px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.close {
+  float: right;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* Signup form */
+input, select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  border: none;
+}
+
+span {
+  color: red;
+  font-size: 14px;
+}
+
+button {
+  background-color: rgb(36, 36, 36);
+  color: white;
+  padding: 10px 15px;
+  border-radius: 10px;
+  border: none;
+}
+
+.option-group {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.option-group label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: black; 
+}
+
+.option-group {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 10px;
+}
+
+.option-group input {
+  margin-right: 5px;
+}
+
+form p {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+button {
+  background: linear-gradient(to right, rgb(33, 56, 119), rgb(70, 120, 180));
+  color: white;
+  padding: 10px 18px;
+  border-radius: 12px;
+  border: none;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(to right, rgb(50, 80, 150), rgb(100, 150, 200));
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  margin-top: 5px;
+  margin-bottom: 10px;
+}
+
+input:focus, select:focus {
+  outline: none;
+  box-shadow: 0 0 5px rgb(125, 172, 179);
+}
+
+#successMessage {
+  color: lightgreen;
+  font-size: 18px;
+  margin-top: 15px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.sit-and-sol-box {
+  max-width: 500px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+input, select {
+  width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+}
+
+.option-group {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 10px;
+}
+
+button {
+  display: block;
+  margin: 20px auto;
+}
+
+button.signin-btn {
+  all: unset; 
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 12px;
+  background-color: rgb(33, 56, 119);
+  color: white;
+  cursor: pointer;
+}

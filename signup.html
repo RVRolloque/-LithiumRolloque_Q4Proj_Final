@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <nav class="navdiv">
+        <div class="imglogo">
+            <img src="Logo.png" width="100px">
+        </div>
+
+        <div class="navcenter">
+            <h1 class="navtitle">Preserving Underwater Treasures</h1>
+        </div>
+    </nav>
+</header>
+
+<main>
+
+<h1>Join the Advocacy 🌊</h1>
+
+<div class="sit-and-sol-box">
+
+<form onsubmit="return validateForm()">
+
+<h2>Personal Information</h2>
+
+<p>Full Name:</p>
+<input type="text" id="fullname">
+<span id="nameError"></span>
+
+<p>Birthdate:</p>
+<input type="date" id="birthdate">
+<span id="birthError"></span>
+
+<p>Sex:</p>
+<div class="option-group">
+    <label><input type="radio" name="sex" value="male"> Male</label>
+    <label><input type="radio" name="sex" value="female"> Female</label>
+</div>
+<span id="sexError"></span>
+
+<p>Email:</p>
+<input type="email" id="email">
+<span id="emailError"></span>
+
+<h2>Account Details</h2>
+
+<p>Username:</p>
+<input type="text" id="username">
+<span id="userError"></span>
+
+<p>Password:</p>
+<input type="password" id="password">
+<span id="passError"></span>
+
+<p>Confirm Password:</p>
+<input type="password" id="confirm">
+<span id="confirmError"></span>
+
+<h2>Your Preferences</h2>
+
+<p>Which issue concerns you the most?</p>
+<select id="category">
+    <option value="">-- choose --</option>
+    <option value="pollution">Water Pollution</option>
+    <option value="acid">Ocean Acidification</option>
+    <option value="fishing">Overfishing</option>
+</select>
+<span id="catError"></span>
+
+<p>How do you help the ocean?</p>
+<div class="option-group">
+    <label><input type="checkbox" name="interest"> Reduce plastic</label>
+    <label><input type="checkbox" name="interest"> Join cleanups</label>
+    <label><input type="checkbox" name="interest"> Save water</label>
+</div>
+<span id="interestError"></span>
+
+<p>How often do you take action?</p>
+<div class="option-group">
+    <label><input type="radio" name="visit"> Daily</label>
+    <label><input type="radio" name="visit"> Weekly</label>
+    <label><input type="radio" name="visit"> Rarely</label>
+</div>
+<span id="visitError"></span>
+
+<br><br>
+<button type="submit">Join Us and Save the Oceans!</button>
+
+</form>
+
+<p id="successMessage"></p>
+
+<br>
+<a href="index.html">Back to Home</a>
+
+</div>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
